@@ -1,0 +1,1 @@
+How to cover my new feature with tests
