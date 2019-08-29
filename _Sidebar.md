@@ -1,4 +1,4 @@
-1. [Aquality Tracking UI](https://github.com/aquality-automation/aquality-tracking-ui/wiki/Aquality-Tracking-UI)
+1. [Aquality Tracking UI](https://github.com/aquality-automation/aquality-tracking-ui/wiki)
 1. [How to serve Back End](https://github.com/aquality-automation/aquality-tracking-ui/wiki/How-to-serve-Back-End)
 1. [How to serve Develop Front end server](https://github.com/aquality-automation/aquality-tracking-ui/wiki/How-to-serve-Develop-Front-end-server)
 1. [Project structure](https://github.com/aquality-automation/aquality-tracking-ui/wiki/Project-structure)
